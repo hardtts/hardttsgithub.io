@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Service — Блог</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        .blog-hero {
+            background: linear-gradient(rgba(30, 27, 27, 0.75), rgba(30, 27, 27, 0.75)), url('img/blog_hero.png') center/cover no-repeat;
+            color: #fff;
+            padding: 80px 0;
+        }
+        .blog-hero-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .blog-hero-left { width: 45%; }
+        .blog-hero-left h1 { font-size: 52px; font-weight: 800; margin: 0; }
+        .blog-hero-right { width: 50%; }
+        .blog-hero-right h2 { font-size: 32px; font-weight: 700; line-height: 1.3; margin-bottom: 20px; }
+        .blog-hero-right p { color: #e2e2e2; font-size: 15px; line-height: 1.6; margin-bottom: 25px; }
+        .btn-orange {
+            background-color: #ff6233;
+            color: #fff;
+            padding: 12px 28px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 4px;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        .btn-orange:hover { background-color: #e05328; }
+
+        .blog-main-section { max-width: 1200px; margin: 60px auto; padding: 0 20px; }
+        .blog-top-layout { display: flex; gap: 50px; margin-bottom: 60px; }
+        .blog-featured { width: 60%; }
+        .blog-featured img { width: 100%; height: 360px; object-fit: cover; border-radius: 4px; }
+        .blog-meta { color: #9391a1; font-size: 13px; margin: 15px 0 8px 0; font-family: 'Inter', sans-serif; }
+        .featured-title { font-size: 26px; color: #1e1b1b; font-weight: 700; text-decoration: none; display: block; margin-bottom: 12px; line-height: 1.4; }
+        .featured-title:hover, .post-mini-title:hover, .grid-title:hover { color: #ff6233; }
+        .blog-featured p { color: #6d6b7c; font-size: 15px; line-height: 1.6; }
+
+        .blog-sidebar { width: 40%; display: flex; flex-direction: column; gap: 30px; }
+        .post-mini { display: flex; gap: 20px; align-items: flex-start; }
+        .post-mini img { width: 140px; height: 100px; object-fit: cover; border-radius: 4px; flex-shrink: 0; }
+        .post-mini-title { font-size: 16px; color: #1e1b1b; font-weight: 700; text-decoration: none; display: block; line-height: 1.4; margin-bottom: 5px; }
+
+        .blog-divider { border: 0; height: 1px; background-color: #e2e2e2; margin: 50px 0; }
+
+        .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 30px; }
+        .grid-item { display: flex; flex-direction: column; }
+        .grid-item img { width: 100%; height: 210px; object-fit: cover; border-radius: 4px; }
+        .grid-title { font-size: 18px; color: #1e1b1b; font-weight: 700; text-decoration: none; display: block; line-height: 1.4; margin-bottom: 10px; }
+        .grid-item p { color: #6d6b7c; font-size: 14px; line-height: 1.5; margin: 0; }
+
+        .blog-cta {
+            background: linear-gradient(90deg, #ff6233 0%, #ff6233 100%);
+            position: relative; overflow: hidden; padding: 60px 0; margin-top: 80px;
+        }
+        .blog-cta-inner {
+            max-width: 1200px; margin: 0 auto; padding: 0 20px;
+            display: flex; justify-content: space-between; align-items: center; color: white;
+        }
+        .blog-cta-inner h2 { font-size: 32px; font-weight: 700; max-width: 600px; line-height: 1.3; margin: 0; }
+        .btn-dark {
+            background-color: #1e1b1b; color: white; padding: 14px 32px;
+            text-decoration: none; font-weight: 600; border-radius: 4px; transition: background 0.3s;
+        }
+        .btn-dark:hover { background-color: #000; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-text">
+                    <span class="logo-car">CAR</span>
+                    <span class="logo-service">SERVICE</span>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="about.html">О нас</a>
+                <a href="blog.html">Блог</a>
+                <a href="contacts.html">Контакт</a>
+            </nav>
+            <div class="contaks">
+                <div class="city-badge">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Москва</span>
+                </div>
+                <a href="tel:77777777" class="phone-link">
+                    <i class="fa-solid fa-phone"></i>
+                    7 777 77 77
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="blog-hero">
+        <div class="blog-hero-inner">
+            <div class="blog-hero-left">
+                <h1>Наш блог</h1>
+            </div>
+            <div class="blog-hero-right">
+                <h2>Проведите диагностику неисправностей автомобиля, если вы мало в нём разбираетесь.</h2>
+                <p>Наши специалисты делятся опытом, полезными инструкциями и актуальными новостями из мира авторемонта, чтобы ваш автомобиль всегда оставался в идеальном техническом состоянии.</p>
+                <a href="#" class="btn-orange">Читать статьи</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="blog-main-section">
+        
+        <div class="blog-top-layout">
+            
+            <article class="blog-featured">
+                <img src="img/leasing_2026.png" alt="Покупка автомобиля">
+                <div class="blog-meta">Опубликовано 5 дней назад</div>
+                <a href="#" class="featured-title">Стоит ли мне покупать новый автомобиль или брать его в лизинг в 2026 году?</a>
+                <p>Подробно рассматриваем изменения на автомобильном рынке, оцениваем финансовые риски, скрытые платежи при покупке в кредит и явные преимущества современных лизинговых программ для физических лиц...</p>
+            </article>
+
+            <aside class="blog-sidebar">
+                
+                <div class="post-mini">
+                    <img src="img/eeg.png" alt="Номерной знак">
+                    <div>
+                        <a href="#" class="post-mini-title">Приобретите потрясающий номерной знак для своего нового автомобиля.</a>
+                        <div class="blog-meta" style="margin: 0;">Опубликовано 5 дней назад</div>
+                    </div>
+                </div>
+
+                <div class="post-mini">
+                    <img src="img/robot_car.png" alt="Робот за рулем">
+                    <div>
+                        <a href="#" class="post-mini-title">Вы бы позволили роботу управлять вашей машиной? Наше будущее в области искусственного интеллекта.</a>
+                        <div class="blog-meta" style="margin: 0;">Опубликовано 5 дней назад</div>
+                    </div>
+                </div>
+
+                <div class="post-mini">
+                    <img src="img/robot_care.png" alt="Электромобили">
+                    <div>
+                        <a href="#" class="post-mini-title">Станут ли электротехнологии вскоре доминировать на дорогах?</a>
+                        <div class="blog-meta" style="margin: 0;">Опубликовано 5 дней назад</div>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+
+        <hr class="blog-divider">
+
+        <div class="blog-grid">
+            
+            <article class="grid-item">
+                <img src="img/​checklist.png" alt="Инфикаторы панели">
+                <div class="blog-meta">Опубликовано 3 месяца назад</div>
+                <a href="#" class="grid-title">Горят индикаторы на панели: что они значат и когда пора в сервис?</a>
+                <p>Разбираем основные пиктограммы приборной панели: от безобидного Check Engine до критического значка давления масла.</p>
+            </article>
+
+            <article class="grid-item">
+                <img src="img/​gadgets.png" alt="Гаджеты в салон">
+                <div class="blog-meta">Опубликовано 3 месяца назад</div>
+                <a href="#" class="grid-title">Топ-5 гаджетов в салон автомобиля, которые сделают поездку комфортнее</a>
+                <p>Полезные устройства для долгих путешествий и ежедневных поездок на работу, которые упростят жизнь каждому водителю.</p>
+            </article>
+
+            <article class="grid-item">
+                <img src="img/srotlaun.png" alt="Чек-лист поездки">
+                <div class="blog-meta">Опубликовано 3 месяца назад</div>
+                <a href="#" class="grid-title">Как подготовить автомобиль к дальней поездке: чек-лист для водителя</a>
+                <p>Что проверить под капотом, какие инструменты взять с собой в дорогу и как спланировать маршрут без технических остановок.</p>
+            </article>
+
+            <article class="grid-item">
+                <img src="img/​tires.png" alt="Замена резины">
+                <div class="blog-meta">Опубликовано 3 месяца назад</div>
+                <a href="#" class="grid-title">Как понять, что пора менять резину, и как выбрать идеальный комплект?</a>
+                <p>Критерии износа протектора, разница между типами резины и практические советы по сезонному хранению покрышек.</p>
+            </article>
+
+            <article class="grid-item">
+                <img src="img/​gadgets.png" alt="Уход за салоном">
+                <div class="blog-meta">Опубликовано 3 месяца назад</div>
+                <a href="#" class="grid-title">Секреты ухода за кожаным салоном: как сохранить вид нового авто</a>
+                <p>Пошаговое руководство по очистке и кондиционированию кожаных сидений для защиты от трещин и выцветания на солнце.</p>
+            </article>
+
+            <article class="grid-item">
+                <img src="img/​leather.png" alt="Стук в подвеске">
+                <div class="blog-meta">Опубликовано 3 месяца назад</div>
+                <a href="#" class="grid-title">Стук в подвеске: как самостоятельно определить причину поломки</a>
+                <p>Учимся различать шумы подвески при прохождении неровностей: диагностика амортизаторов, сайлентблоков и шрусов.</p>
+            </article>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-cta">
+                <h2>Свяжитесь с нами для получения услуг.</h2>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-vk"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div class="footer-col">
+                    <h4>Номер телефона</h4>
+                    <p>7 777 77 77</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Адрес</h4>
+                    <p>ул. Тверская, д. 12, стр. 1, Москва, 125009</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Работаем</h4>
+                    <p>Понедельник и Пятница с 9:00 до 23:00</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <span class="footer-logo">Car Service</span>
+                <nav>
+                    <a href="index.html">Главная</a>
+                    <a href="about.html">О нас</a>
+                    <a href="blog.html">Блог</a>
+                    <a href="contacts.html">Контакт</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
