@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Service — Автодиагностика</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        
+        .page-title-section {
+            max-width: 1200px;
+            margin: 40px auto 20px auto;
+            padding: 0 20px;
+        }
+        .page-title-section h1 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #1e1b1b;
+            margin: 0;
+        }
+
+        .service-layout {
+            max-width: 1200px;
+            margin: 0 auto 60px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 50px;
+        }
+
+        
+        .service-sidebar {
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+        }
+        .sidebar-box {
+            background-color: #f2f2f2;
+            padding: 25px;
+            border-radius: 4px;
+        }
+        .sidebar-box h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1e1b1b;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        .service-menu-item {
+            background-color: #fff;
+            padding: 18px;
+            margin-bottom: 12px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+            color: #1e1b1b;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s;
+        }
+        .service-menu-item:last-child { margin-bottom: 0; }
+        .service-menu-item i { color: #1e1b1b; font-size: 18px; width: 20px; text-align: center; }
+        .service-menu-item.active {
+            background-color: #ff6233;
+            color: #fff;
+        }
+        .service-menu-item.active i { color: #fff; }
+        
+        .benefit-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .benefit-icon {
+            width: 24px;
+            height: 24px;
+            background-color: #1e1b1b;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+        .benefit-icon.black-bg { background-color: #1e1b1b; }
+        .benefit-icon i { font-size: 11px; }
+        .benefit-text h4 { font-size: 16px; font-weight: 700; color: #1e1b1b; margin: 0 0 5px 0; }
+        .benefit-text p { color: #6d6b7c; font-size: 13px; line-height: 1.5; margin: 0; }
+
+        
+        .service-content {
+            width: 70%;
+        }
+        .main-service-img {
+            width: 100%;
+            height: auto;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 30px;
+        }
+        .service-content h2 {
+            font-size: 26px;
+            font-weight: 700;
+            color: #1e1b1b;
+            line-height: 1.4;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        .service-content p {
+            color: #6d6b7c;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        .important-note {
+            border-left: 3px solid #ff6233;
+            padding-left: 20px;
+            margin: 30px 0;
+            color: #1e1b1b;
+            font-weight: 500;font-size: 15px;
+            line-height: 1.6;
+        }
+
+        
+        .split-cta-section {
+            width: 100%;
+            background-color: #1e1b1b;
+            display: flex;
+            align-items: stretch;
+        }
+        .cta-side-img {
+            width: 25%;
+            object-fit: cover;
+        }
+        .cta-center-orange {
+            width: 50%;
+            background-color: #ff6233;
+            color: #fff;
+            padding: 50px 40px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .cta-center-orange h2 {
+            font-size: 28px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-top: 0;
+            margin-bottom: 25px;
+            max-width: 450px;
+        }
+        .btn-cta-dark {
+            background-color: #1e1b1b;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .btn-cta-dark:hover { background-color: #000; }
+    </style>
+</head>
+<body>
+
+   
+    <header>
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-text">
+                    <span class="logo-car">CAR</span>
+                    <span class="logo-service">SERVICE</span>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href=>О нас</a>
+                <a href="blog.html">Блог</a>
+                <a href="contacts.html">Контакт</a>
+            </nav>
+            <div class="contaks">
+                <div class="city-badge">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Москва</span>
+                </div>
+                <a href="tel:77777777" class="phone-link">
+                    <i class="fa-solid fa-phone"></i>
+                    7 777 77 77
+                </a>
+            </div>
+        </div>
+    </header>
+
+    
+    <div class="page-title-section">
+        <h1>Автодиагностика</h1>
+    </div>
+
+    
+    <main class="service-layout">
+        
+        
+        <aside class="service-sidebar">
+            
+            
+            <div class="sidebar-box">
+                <h3>Другие услуги</h3>
+                <a href="#" class="service-menu-item">
+                    <i class="fa-solid fa-gear"></i>
+                    Ремонт двигателя
+                </a>
+                <a href="#" class="service-menu-item active">
+                    <i class="fa-solid fa-car"></i>
+                    Диагностика авто
+                </a>
+                <a href="#" class="service-menu-item">
+                    <i class="fa-solid fa-battery-three-quarters"></i>
+                    Аккумуляторы
+                </a>
+            </div>
+
+            
+            <div class="sidebar-benefits">
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fa-solid fa-gear"></i></div>
+                    <div class="benefit-text">
+                        <h4>Комфортное обслуживание</h4>
+                        <p>Ремонтируем автомобиль в день обращения. Вам не придется долго ждать свою машину.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fa-solid fa-user-tie"></i></div>
+                    <div class="benefit-text">
+                        <h4>Профессиональные мастера</h4>
+                        <p>В нашей команде работают только сертифицированные специалисты с опытом работы от 5 лет.</p>
+                    </div></div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon black-bg"><strong>$</strong></div>
+                    <div class="benefit-text">
+                        <h4>Честная стоимость</h4>
+                        <p>Вы платите только за реальные неисправности. Предоставляем детальный отчет за каждую деталь.</p>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+        
+        <section class="service-content">
+            <img src="img/audi_blue.png" alt="Синий автомобиль Ауди диагностика" class="main-service-img">
+            
+            <h2>Индикаторы на приборной панели — это самый очевидный сигнал для начала диагностики.</h2>
+            <p>Современный автомобиль оснащен десятками датчиков, которые непрерывно следят за работой всех ключевых систем. Когда на приборной панели загорается новый символ, машина буквально пытается сказать вам о возникшей неполадке. Игнорирование этих предупреждений может превратить мелкую неисправность в дорогостоящий ремонт или, что еще хуже, поставить под угрозу вашу безопасность на дороге.</p>
+            <p>Все индикаторы разделены по цветам по принципу светофора. Зеленые и синие значки просто сообщают о включенных функциях (например, фарах). Желтые предупреждают о некритичных сбоях или напоминают о необходимости обслуживания — с ними можно доехать до автосервиса самостоятельно. Красные же требуют немедленной реакции: при их появлении необходимо сразу остановиться, заглушить двигатель и вызвать эвакуатор, чтобы не заклинило мотор или не отказали тормоза.</p>
+
+            <h2>Откладывание диагностики и ремонта может привести к еще более серьезным проблемам в будущем.</h2>
+            <p>Многие автовладельцы склонны игнорировать мелкие симптомы неисправностей, такие как легкий стук в подвеске, едва заметный скрип тормозов или плавающие обороты двигателя. Кажется, что машина едет, а значит, визит в сервис можно отложить до зарплаты или следующего месяца. Однако в автомобиле все узлы взаимосвязаны: одна изношенная копеечная деталь неизбежно начинает разрушать соседние, более дорогие элементы системы.</p>
+
+            <div class="important-note">
+                Помните: своевременное устранение мелкой неполадки на ранней стадии обходится в разы дешевле, чем капитальный ремонт агрегата после его внезапного отказа в дороге.
+            </div>
+        </section>
+
+    </main>
+
+    
+    <section class="split-cta-section">
+        <img src="img/​audi_white_left.png" alt="Белая Ауди вид сзади" class="cta-side-img">
+        <div class="cta-center-orange">
+            <h2>Свяжитесь с нами по любым вопросам, касающимся предоставляемых услуг.</h2>
+            <a href="contacts.html" class="btn-cta-dark">Связаться с нами</a>
+        </div>
+        <img src="img/​car_hood_right.png" alt="Открытый капот машины ремонт" class="cta-side-img">
+    </section>
+
+    
+    <footer>
+        <div class="footer-top">
+            <div class="footer-cta">
+                <h2>Свяжитесь с нами для получения услуг.</h2>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-vk"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div class="footer-col">
+                    <h4>Номер телефона службы поддержки</h4>
+                    <p>7 777 77 77</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Адрес</h4>
+                    <p>ул. Тверская, д. 12, стр. 1, Москва, 125009</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Часы работы</h4>
+                    <p>Понедельники Пятница с 9:00 до 23:00</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <span class="footer-logo">Car service</span>
+                <nav>
+                    <a href="index.html">Главная</a>
+                    <a href="about.html">О нас</a>
+                    <a href="#">Услуги</a>
+                    <a href="blog.html">Блог</a>
+                    <a href="contacts.html">Связаться с нами</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

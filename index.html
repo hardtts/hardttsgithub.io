@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Service</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="logo">
+                <img src="img/logo.png" alt="Логотип" style="width: 30px; height: auto;">
+                <div class="logo-text">
+                    <span class="logo-car">CAR</span>
+                    <span class="logo-service">SERVICE</span>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="about.html">О нас</a>
+                <a href="blog.html">Блог</a>
+                <a href="contacts.html">Контакт</a>
+            </nav>
+            <div class="contacts">
+                <div class="city-badge">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Москва</span>
+                </div>
+                <a href="tel:77777777" class="phone-link">
+                    <i class="fa-solid fa-phone"></i>
+                    7 777 77 77
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-text">
+                <h1>Пройдите техническое обслуживание своего автомобиля онлайн в одном месте</h1>
+                
+                <a href="#quote-form" class="btn-primary">Забронировать услугу</a>
+                <div class="hero-info">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Мы работаем: Понедельник и Пятница с 9:00 до 23:00</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-box">
+                    <img src="img/car1.png" alt="Механик">
+                    <div class="hero-rating">
+                        <span class="rating-score">4.5/5</span>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star-half-stroke"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <div class="container">
+            <div class="why-left">
+                <h2>Мы серьезно относимся к обслуживанию автомобилей</h2>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Удобный сервис</li>
+                    <li><i class="fa-solid fa-check"></i> Экспертное мнение</li>
+                    <li><i class="fa-solid fa-check"></i> Прозрачное ценообразование</li>
+                </ul>
+                <a href="about.html" class="link-arrow">Узнать больше о нас <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="why-right">
+                <h2>Получите расценки на техническое обслуживание автомобиля.</h2>
+               
+                <form id="quote-form" class="quote-form" action="#" method="get">
+                    <input type="text" placeholder="Имя и Фамилия" name="name">
+                    <input type="text" placeholder="Мы свяжемся для подтверждения заказа услуги" name="email">
+                    <select name="mileage">
+                        <option>Выберите подходящий пробег</option>
+                        <option>до 50 000 км</option>
+                        <option>50 000 – 100 000 км</option>
+                        <option>свыше 100 000 км</option>
+                    </select>
+                    <input type="tel" placeholder="Введите номер телефона" name="phone">
+                    <button type="submit" class="btn-primary">Получить вашу цену</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <div class="process-left">
+                <h2>Мы придерживаемся четкой процедуры, чтобы помочь вам.</h2>
+                <p>Наша команда профессионалов обеспечивает полный цикл обслуживания автомобилей — от первой консультации до готового результата.</p>
+                <a href="about.html" class="btn-primary">Узнать больше</a>
+            </div>
+            <div class="process-right">
+                <div class="process-step">
+                    <div class="step-num">01</div>
+                    <div class="step-info">
+                        <h4>Получить предложение</h4>
+                        <p>Заполните форму на сайте. Получите расчёт стоимости за 5 минут.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">02</div>
+                    <div class="step-info">
+                        <h4>Записаться на приём</h4>
+                        <p>Выберите удобную дату приёма. Подтвердите запись по телефону.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">03</div>
+                    <div class="step-info">
+                        <h4>Выполните необходимое обслуживание</h4>
+                        <p>Передайте автомобиль нашим мастерам. Получите гарантированный результат.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <p class="section-label">Что мы предлагаем</p>
+            <h2>Мы предлагаем полный спектр услуг по ремонту и техническому обслуживанию автомобилей.</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Диагностика</span>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Ремонт электрики</span>
+                </div>
+                <div class="service-card active">
+                    <i class="fa-solid fa-car"></i>
+                    <span>Ремонт кузова</span>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-wrench"></i>
+                    <span>Техническое обслуживание</span>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-car-burst"></i>
+                    <span>Кузовные работы</span>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Замена КПП</span>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Ремонт по ОСАГО/КАСКО</span>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <span>Слесарный ремонт</span>
+                </div>
+            </div>
+            <a href="#quote-form" class="link-arrow">Увидеть все услуги <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="cta-inner">
+            <div class="cta-text">
+                <h2>Свяжитесь с нами по любым вопросам, касающимся предоставляемых услуг.</h2>
+                
+                <a href="contacts.html" class="btn-primary">Связаться с нами</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container"><div class="stat-item">
+                <span class="stat-num">20+</span>
+                <span class="stat-label">Мастеров</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">10+</span>
+                <span class="stat-label">Лет опыта</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">12К+</span>
+                <span class="stat-label">Выполненных заказов</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">100%</span>
+                <span class="stat-label">Гарантия качества</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="brands">
+        <div class="container">
+            <h2>Бренды, которые мы обслуживаем</h2>
+            <div class="brands-grid">
+                <div class="brand-item">Toyota</div>
+                <div class="brand-item">BMW</div>
+                <div class="brand-item">Mercedes</div>
+                <div class="brand-item">Audi</div>
+                <div class="brand-item">Volkswagen</div>
+                <div class="brand-item">Kia</div>
+                <div class="brand-item">Hyundai</div>
+                <div class="brand-item">Ford</div>
+                <div class="brand-item">Nissan</div>
+                <div class="brand-item">Lada</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="container">
+            <h2>Наши клиенты отзываются о нашем сервисе только положительно.</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="reviewer">
+                        <div class="avatar">М</div>
+                        <div>
+                            <strong>Максим (BMW M 1250 GS)</strong>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Приехал байк после небольшого скользяка — нужно было выправить руль, заменить рычаг сцепления и восстановить пластик. Парни справились на отлично! Мотоцикл как новый, геометрия идеальна!</p>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer">
+                        <div class="avatar orange">Ю</div>
+                        <div>
+                            <strong>Юрий (Audi e-tron)</strong>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Отличный современный сервис! Провели техническую диагностику и замену технических жидкостей на моей Audi e-tron. Всё быстро, профессионально и по адекватной цене. Буду обращаться снова!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2>Часто задаваемые вопросы</h2>
+            <div class="faq-list">
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Сколько времени должен занять ремонт автомобиля?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p class="faq-answer">Сроки зависят от типа и объема работ. Простые процедуры обслуживания обычно занимают 1–2 часа. На более сложный ремонт уходит от одного до нескольких дней.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Как мне записаться на техобслуживание своего автомобиля?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p class="faq-answer">Вы можете заполнить форму на сайте, позвонить нам или написать в мессенджер. Мы свяжемся с вами в течение 30 минут.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Какие ремонтные услуги предоставляются?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p class="faq-answer">Мы предоставляем полный спектр: диагностика, кузовной ремонт, ремонт электрики, ТО, замена масла, шиномонтаж и многое другое.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Как найти автомастерские поблизости?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p class="faq-answer">Наш сервисный центр расположен по адресу: ул. Тверская, д. 12, стр. 1, Москва. Легко добраться на метро или автомобиле.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        Используете ли вы оригинальные запчасти при ремонте?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p class="faq-answer">Да, мы используем только оригинальные или сертифицированные аналоги запчастей с гарантией качества.</p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-cta">
+                <h2>Свяжитесь с нами для получения услуг.</h2>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-vk"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div class="footer-col">
+                    <h4>Номер телефона</h4>
+                    <p>7 777 77 77</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Адрес</h4>
+                    <p>ул. Тверская, д. 12, стр. 1, Москва, 125009</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Работаем</h4>
+                    <p>Понедельник и Пятница с 9:00 до 23:00</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <span class="footer-logo">Car Service</span>
+                <nav>
+                    <a href="index.html">Главная</a>
+                    <a href="#quote-form">Услуги</a> <!-- Ведет на форму -->
+                    <a href="blog.html">Блог</a>
+                    <a href="contacts.html">Контакт</a>
+                    <a href="contacts.html">Связаться с нами</a> <!-- Ведет на контакты -->
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
